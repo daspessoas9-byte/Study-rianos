@@ -1,4 +1,3 @@
-
 /* StudySpace V3 additions: shared colors, forms and new screens */
 .app { --ink:#40392f; --muted:#81786c; --line:#e8e0d4; --surface:#fffefa; --surface-soft:#f3eee5; --accent:#8a7050; --accent-dark:#70583d; --accent-soft:#eee5d8; }
 .app.theme-sage { --bg:#f2f6f0; --surface:#fffefa; --surface-soft:#e8efe6; --line:#dce6da; --accent:#647c66; --accent-dark:#4e6650; --accent-soft:#e2ebe0; }
